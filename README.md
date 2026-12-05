@@ -60,7 +60,7 @@ Follow these simple steps to run the application on your computer:
 
 &#x20; 
 
-&#x20;    git clone \[https://github.com/pejalcoco/CSC584-Individual-Assignment-2.git](https://github.com/pejalcoco/CSC584-Individual-Assignment-2.git)
+&#x20;    git clone \[[https://github.com/pejalcoco/CSC584-Individual-Assignment-2.git](https://github.com/pejalcoco/CSC584-Individual-Assignment-2.git)](https://github.com/pejalcoco/CSC584-Individual-Assignment-2/blob/main/README.md)
 
 &#x20;
 
@@ -166,7 +166,4 @@ Follow these simple steps to run the application on your computer:
 
 ### 14.Whatsapp Link 
 ![Result Page Screenshot](whatsapps.png)
-
-
-\*(Note: Replace this image path with your actual output page screenshot)\*
 
