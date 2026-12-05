@@ -128,7 +128,7 @@ Follow these simple steps to run the application on your computer:
 ![Form Page Screenshot](front.png)
 
 ### 2.Fill Form Page (`index.html`)
-![Form Page Screenshot](fill 1.png)
+![Form Page Screenshot](fill1.png)
 
 ### 3.Student Profile Details (`ProfileInfo.jsp`)
 ![Form Page Screenshot](Result fill.png)
