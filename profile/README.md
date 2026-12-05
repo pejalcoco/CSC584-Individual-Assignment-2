@@ -7,7 +7,7 @@ This Java based student profile web app uses HTML, CSS, and JSP for its interfac
 
 \## 📌 Project Description
 
-This is a web-based student profile application built for CSC584 Individual Assignment 1. The system lets students from the Faculty of Computer \& Mathematical Sciences (FSKM) at UiTM Shah Alam fill in their profile details using an online form and displays the submitted data neatly on a profile card.
+This is a web based student profile application built for CSC584 Individual Assignment 2. The system lets students from the Faculty of Computer \& Mathematical Sciences (FSKM) at UiTM Shah Alam fill in their profile details using an online form and displays the submitted data neatly on a profile card.
 
 
 
@@ -19,11 +19,11 @@ This is a web-based student profile application built for CSC584 Individual Assi
 
 \- \*\*Programming Language:\*\* Java (Servlet) \& JSP (JavaServer Pages)
 
-\- \*\*Frontend:\*\* HTML5, CSS3, JavaScript
+\- \*\*Frontend:\*\* HTML, CSS, JavaScript
 
-\- \*\*IDE:\*\* NetBeans IDE
+\- \*\*IDE:\*\* NetBeans IDE 8.2
 
-\- \*\*Server:\*\* Apache Tomcat Server (v8.5 / v9.0 / v10.0)
+\- \*\*Server:\*\* GlassFish Server 4.1.1
 
 \- \*\*Icons \& Fonts:\*\* FontAwesome 6.4.0 \& Google Fonts
 
@@ -47,7 +47,7 @@ Follow these simple steps to run the application on your computer:
 
 &#x20;    ```bash
 
-&#x20;    git clone \[https://github.com/pejalcoco/CSC584-Individual-Assignment-1.git](https://github.com/pejalcoco/CSC584-Individual-Assignment-1.git)
+&#x20;    git clone \[https://github.com/pejalcoco/CSC584-Individual-Assignment-2.git](https://github.com/pejalcoco/CSC584-Individual-Assignment-2.git)
 
 &#x20;    ```
 
@@ -65,7 +65,7 @@ Follow these simple steps to run the application on your computer:
 
 &#x20;  - Right-click on the project name > select `Properties` > click `Run`.
 
-&#x20;  - Make sure \*\*Apache Tomcat\*\* is selected as the target server.
+&#x20;  - Make sure \*\*Apache GlassFish Server 4.1.1\*\* is selected as the target server.
 
 
 
@@ -79,11 +79,11 @@ Follow these simple steps to run the application on your computer:
 
 5\. \*\*Open in Browser:\*\*
 
-&#x20;  - After Tomcat starts, open your browser and go to:
+&#x20;  - After GlassFish Server starts, open your browser and go to:
 
 &#x20;    ```text
 
-&#x20;    http://localhost:8080/CSC584-Individual-Assignment-1/
+&#x20;    http://localhost:8080/CSC584-Individual-Assignment-2/
 
 &#x20;    ```
 
@@ -111,17 +111,30 @@ Follow these simple steps to run the application on your computer:
 
 
 
-\### 1. Form Page (`index.html`)
+### 1.Form Page (`index.html`)
+![Form Page Screenshot](front.png)
 
-!\[Form Page Screenshot](build/web/datc3.jpg)
+### 2.Fill Form Page (`index.html`)
+![Form Page Screenshot](fill.png)
 
-\*(Note: Replace this image path with your actual form page screenshot)\*
+### 3.Student Profile Details (`ProfileInfo.jsp`)
+![Form Page Screenshot](result1.png)
 
+### 4.Student Profile Details (`ProfileInfo.jsp`)
+![Form Page Screenshot](result2.png)
 
+### 5.Frequently Asked Questions (`index.html`)
+![Form Page Screenshot](open1.png)
 
-\### 2. Result Page (`ProfileInfo.jsp`)
+### 6.Frequently Asked Questions (`index.html`)
+![Result Page Screenshot](ask.png)
 
-!\[Result Page Screenshot](build/web/datc3.jpg)
+### 7.Whatsapp Link (`index.html`)
+![Result Page Screenshot](open2.png)
+
+### 8.Whatsapp Link (`index.html`)
+![Result Page Screenshot](whatsapps.png)
+
 
 \*(Note: Replace this image path with your actual output page screenshot)\*
 
