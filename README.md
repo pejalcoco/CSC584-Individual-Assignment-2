@@ -136,6 +136,10 @@ Follow these simple steps to run the application on your computer:
 ### 4.Student Profile Details 
 ![Form Page Screenshot](result2.png)
 
+### 5.View All Saved Profile 
+![Form Page Screenshot](x1.png)
+![Form Page Screenshot](x2.png)
+
 ### 5.Frequently Asked Questions 
 ![Form Page Screenshot](open1.png)
 
