@@ -133,32 +133,38 @@ Follow these simple steps to run the application on your computer:
 ### 3.Student Profile Details 
 ![Form Page Screenshot](Resultfill.png)
 
-### 4.Student Profile Details 
-![Form Page Screenshot](result2.png)
-
-### 5.View All Saved Profile 
+### 4.View All Saved Profile 
 ![Form Page Screenshot](x1.png)
 ![Form Page Screenshot](x2.png)
 
-### 6.Search/ Filter Features 
+### 5.Search/ Filter Features 
 ![Form Page Screenshot](Result.Search.Filter2.png)
 
-### 7.Delete Features 
+### 6.Delete Features 
 ![Form Page Screenshot](D1.png)
 
-### 8.Delete Features 
+### 7.Delete Features 
 ![Form Page Screenshot](ResultDelete.png)
 
-### 5.Frequently Asked Questions 
+### 8.Edit Features 
+![Form Page Screenshot](Edit1.png)
+
+### 9.Reset Features 
+![Form Page Screenshot](Result.Search.Filter2.png)
+
+### 10.Reset Features 
+![Form Page Screenshot](ResultReset.png)
+
+### 11.Frequently Asked Questions 
 ![Form Page Screenshot](open1.png)
 
-### 6.Frequently Asked Questions 
+### 12.Frequently Asked Questions 
 ![Result Page Screenshot](ask.png)
 
-### 7.Whatsapp Link 
+### 13.Whatsapp Link 
 ![Result Page Screenshot](open2.png)
 
-### 8.Whatsapp Link 
+### 14.Whatsapp Link 
 ![Result Page Screenshot](whatsapps.png)
 
 
