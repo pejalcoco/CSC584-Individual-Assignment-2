@@ -58,11 +58,11 @@ Follow these simple steps to run the application on your computer:
 
 &#x20;  - Download this repository as a ZIP file or clone it using Git:
 
-&#x20;    ```bash
+&#x20; 
 
 &#x20;    git clone \[https://github.com/pejalcoco/CSC584-Individual-Assignment-2.git](https://github.com/pejalcoco/CSC584-Individual-Assignment-2.git)
 
-&#x20;    ```
+&#x20;
 
 
 
@@ -94,11 +94,11 @@ Follow these simple steps to run the application on your computer:
 
 &#x20;  - After GlassFish Server starts, open your browser and go to:
 
-&#x20;    ```text
+&#x20;    
 
-&#x20;    http://localhost:8080/CSC584-Individual-Assignment-2/
+&#x20;    http://localhost:8080/profile/
 
-&#x20;    ```
+&#x20;   
 
 
 
