@@ -124,28 +124,28 @@ Follow these simple steps to run the application on your computer:
 
 
 
-### 1.Form Page (`index.html`)
+### 1.Form Page 
 ![Form Page Screenshot](front.png)
 
-### 2.Fill Form Page (`index.html`)
+### 2.Fill Form Page 
 ![Form Page Screenshot](fill1.png)
 
-### 3.Student Profile Details (`ProfileInfo.jsp`)
-![Form Page Screenshot](Result fill.png)
+### 3.Student Profile Details 
+![Form Page Screenshot](Resultfill.png)
 
-### 4.Student Profile Details (`ProfileInfo.jsp`)
+### 4.Student Profile Details 
 ![Form Page Screenshot](result2.png)
 
-### 5.Frequently Asked Questions (`index.html`)
+### 5.Frequently Asked Questions 
 ![Form Page Screenshot](open1.png)
 
-### 6.Frequently Asked Questions (`index.html`)
+### 6.Frequently Asked Questions 
 ![Result Page Screenshot](ask.png)
 
-### 7.Whatsapp Link (`index.html`)
+### 7.Whatsapp Link 
 ![Result Page Screenshot](open2.png)
 
-### 8.Whatsapp Link (`index.html`)
+### 8.Whatsapp Link 
 ![Result Page Screenshot](whatsapps.png)
 
 
